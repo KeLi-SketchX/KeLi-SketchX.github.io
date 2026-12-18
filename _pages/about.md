@@ -28,7 +28,65 @@ Led the drafting of the national standard series *Artificial Intelligence—Agen
 Under the guidance of the Ministry of Industry and Information Technology, co‑founded the [**Agent Interconnection Community**](https://aip.openatom.tech ), open‑sourced core protocol code[[Atomgit](https://atomgit.com/AIP-PUB/Agent-Interconnection-Protocol-Project)、[Github](https://github.com/AIP-PUB/Agent-Interconnection-Protocol-Project)].The community has attracted more than 100 enterprises including Huawei, Alibaba, and Xiaomi to participate in joint development, with applications deployed in over 50 enterprises across education, manufacturing, healthcare, and other sectors, effectively promoting the industrial translation of agent technologies.
 
 # Publications
+### **2027**
+
+<font size=3>
+Xiao Yuan, Hao Jiang, Zeyu Zhao, <b>Ke Li</b>, HUIYING ZHAO, Honggang Zhang, LAN YANG.
+<br>
+AAAI
+</font>
+
+[**Class-Asymmetric Expert Routing for Domain-Incremental Deepfake Detection**](https://openreview.net/pdf?id=AmRldLeXK5)
+
+
+<font size=3>
+Runan Yin, keliang chen, Chao Zhang, Ye Li, Yi-Zhe Song, <b>Ke Li</b> . <b>Corresponding author</b>
+<br>
+AAAI
+</font>
+
+[**RevDistill: Progressive Reverse-Transition Distillation for One-Step Diffusion Generation**](https://openreview.net/pdf?id=qb8mz3JTpn)
+
+
+<font size=3>
+Shiyi Lin, Feiyu Shi, lizongze, Yitian Huang, Litun Tan, <b>Ke Li</b> , keliang chen.
+<br>
+AAAI
+</font>
+
+[**RAVECache: Coupling Exact-Budget Refresh Allocation with Velocity-Controlled Residual Forecasting for Diffusion Transformer Acceleration**](https://openreview.net/pdf?id=hHZXfVy0w5)
+
 ### **2026**
+
+<font size=3>
+Lan Yang, Minghan Yang, <b>Ke Li</b>, Honggang Zhang, Kaiyue Pang, Yi-Zhe Song.
+<br>
+IEEE Transactions on Multimedia (TMM)
+</font>
+
+[**SynMind: Reducing Semantic Hallucination in fMRI-Based Image Reconstruction**](https://ieeexplore.ieee.org/document/11692650)
+
+
+<font size=3>
+Jingxuan Liu, Haoyang He, Xuan Yang, Shuyuan ZHU, <b>Ke Li</b>, Hong Wu, LAN YANG, Jian Chang, Honggang Zhang. 
+<br>
+ACMMM
+</font>
+
+[**Every Victim Tells a Dialogue: Reconstructing 80K Audio-Text Anti-Fraud Conversations from Case Narratives**](https://dl.acm.org/doi/epdf/10.1145/3767308.3835796)
+
+
+
+<font size=3>
+Jiangning Wei,Hao Yu , Lixiong Qin, Bo Yu, Dandan Xiao, <b>Ke Li</b>, Jun Liu.
+<br>
+Pattern Recognition(PR)
+</font>
+&&&&&&&&&&&&&&&
+
+[**Learning robust representations for highly dynamic pose estimation via mixture of spatiotemporal experts**](http://keli-sketchx.github.io/files/PR2026.pdf)
+
+
 <font size=3>
 Hongju Su, <b>Ke Li</b>, LAN YANG, Honggang Zhang, Yi-Zhe Song. <b>Corresponding author</b>
 <br>
@@ -43,7 +101,7 @@ Wang Ruyuan, Liu Sunyan, Zhao Yuxi, Su Yuhang, Peng Qiyue, Zhu Linsha, Zheng Yiq
 Breast Cancer Research
 </font>
 
-heTLScope: A Deep Learning Framework for Quantifying Tertiary Lymphoid Structures from H&E Images Reveals Prognostic Heterogeneity Across Breast Cancer Subtypes.
+[**TLScope: A Deep Learning Framework for Quantifying Tertiary Lymphoid Structures from H&E Images Reveals Prognostic Heterogeneity Across Breast Cancer Subtypes.**](https://link.springer.com/article/10.1186/s13058-026-02241-8)
 
 
 <font size=3>

@@ -82,9 +82,8 @@ Jiangning Wei,Hao Yu , Lixiong Qin, Bo Yu, Dandan Xiao, <b>Ke Li</b>, Jun Liu.
 <br>
 Pattern Recognition(PR)
 </font>
-&&&&&&&&&&&&&&&
 
-[**Learning robust representations for highly dynamic pose estimation via mixture of spatiotemporal experts**](http://keli-sketchx.github.io/files/PR2026.pdf)
+[**Learning robust representations for highly dynamic pose estimation via mixture of spatiotemporal experts**](https://www.sciencedirect.com/science/article/abs/pii/S0031320326005832)
 
 
 <font size=3>
